@@ -185,7 +185,7 @@ AI tools that help creators produce content faster.
 - [Midjourney](https://www.midjourney.com) - AI image generation for visuals and concepts.
 - [Runware](https://runware.ai) - Fast AI image generation API.
 - [Fal.ai](https://fal.ai) - Generative AI inference platform.
-- [Descript](https://www.descript.com) - AI video and audio editor with transcription.
+- [Cotton for Creator Managers](https://www.heycotton.app/for/creator-managers) - Chrome extension that keeps creators and brands in one list, moves deals on email, writes a weekly memo per creator, and chases invoices. - [Descript](https://www.descript.com) - AI video and audio editor with transcription.
 - [Captions](https://www.captions.ai) - AI video editor for short-form content.
 - [Deskive](https://deskive.com) - All-in-one AI-powered workspace replacing Slack, Notion, Trello, Google Drive, and Zoom.
 - [Fluxez](https://fluxez.com) - Generate a full working app from a single prompt.
